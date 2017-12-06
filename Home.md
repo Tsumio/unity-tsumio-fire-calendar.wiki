@@ -6,8 +6,8 @@ And this system can also be used for Diary!
 Hope this program help, and enjoy creating game!
 
 ## How To Use
-TsumioFireCalendar is a simple system.
-But, when using for the first time, there may be a confusion.
+TsumioFireCalendar is a simple system.  
+But, when using for the first time, there may be a confusion.  
 If you are in trouble, please see [HowToUse](HowToUse).
 
 ## API Reference

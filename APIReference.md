@@ -17,6 +17,7 @@ API Reference
 ### Properties
 #### DefaultDate
 Get the default date.
-#####
-Declaration  
-`public static DateTime? DefaultDate{ get; }`
+##### Declaration  
+```csharp
+public static DateTime? DefaultDate{ get; }
+```
