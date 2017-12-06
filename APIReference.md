@@ -4,7 +4,7 @@ API Reference
 ### Properties
 * [DefaultDate](#defaultdate)
 ### Methods
-* [AddDiaryData(DateTime date, string text)](#adddiarydata-datetime)
+* [AddDiaryData(DateTime date, string text)](#adddiarydata-date)
 * AddDiaryData(int year, int month, int day, string text)
 * GetSaveFile()
 * SetNewDiaryList(List<DiaryData> newDiaryList)
@@ -25,7 +25,7 @@ public static DateTime? DefaultDate{ get; }
 
 ### Methods
 --
-#### <a name="adddiarydata-datetime">AddDiaryData(DateTime date, string text)</a>
+#### AddDiaryData(DateTime date, string text)
 Add a diary data to current diary list.
 ##### Parameters
 * *date*  
