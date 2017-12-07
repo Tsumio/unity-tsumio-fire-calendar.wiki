@@ -48,7 +48,7 @@ If you want to use TsumioFireCalendar, you should set up this calendar.
 ### Inspector
 TsumioFireCalendar object has CurrentCalendar script component.  
 You should make the settings for this component appropriate.
-![CalendarInspector](images/calendar-inspector.JPG "CalendarInspector")  
+![CalendarInspector](./images/calendar-inspector.JPG "CalendarInspector")  
 #### InspectorDate
 * *CanUseInspectorData*  
  ->If it is true, you can use InspectorDate settings.If it is false, all settings of InspectorDate are ignored.
@@ -63,7 +63,7 @@ You should make the settings for this component appropriate.
  If it is true, other month day area can show other month day(But not selectable).  
  If it is false, other month day area don't show anything.
 ### SampleImage
-![CalendarSample](images/calendar-sample.JPG "CalendarSample")  
+![CalendarSample](./images/calendar-sample.JPG "CalendarSample")  
 --
 
 --
