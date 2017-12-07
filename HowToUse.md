@@ -22,10 +22,10 @@ How To Use
  -> To get the initial data.
 * *Default diary list can be registered from inspector of TsumioFireCalendar object*  
  -> This function is being executed by the CurrentCalendar script.  
-### 特に重要なこと
-* ・1年1月から9999年12月までの表示が可能
-* ・Utilityクラスを使用する場合、Utilityクラスの使用以前に必ず一度はカレンダーを表示していなければならない
-* ・TsumioFireCalendarオブジェクトのインスペクターから日記の初期値を登録可能（CurrentCalendarスクリプト）
+### Important
+* *It is possible to display from January 1st to December 9999*
+* *When using the Utility class, you must display the calendar at least once before using the Utility class*  
+* *Default diary list can be registered from inspector of TsumioFireCalendar object*
 --
 
 --
@@ -59,7 +59,7 @@ You should make the settings for this component appropriate.
  When open the calendar, the date set here will be displayed first.  
  But `SetDefaultDate()` setting has priority. 
 #### CanUseOtherMonthDay
-* *CanUseOtherMonthDay*
+* *CanUseOtherMonthDay*  
  If it is true, other month day area can show other month day(But not selectable).  
  If it is false, other month day area don't show anything.
 ### SampleImage
@@ -69,14 +69,34 @@ You should make the settings for this component appropriate.
 --
 ## Diary
 ### About
-hoge
+Each day can contain a diary.  
+Player can see these diary freely in the diary mode.  
+These diary can set by inspector or by script.
 ### Feature
-hoge
+* *ShowTwoDays*  
+ -> Player can see the diary for two day, in other words, player can see the selected day and the next day diary on the same time.But when choosing the end of the month, the diary of the next day will be empty.
+* *RuledLine*  
+ -> You can set the display/non-display of ruled lines in the diary.
+* *WriteInhibit*  
+ -> Player can not write a diary.Only developer can write a diary freely.So, This program is for game developers, not for those who simply want to write a diary!
 ### Usage
-hoge
+1. Select a day that contains a diary.
+2. Click(or touch) "Open Diary" button.
+3. You can see the diary.
+4. Click(or touch) "Close Diary" button when you want to end diary mode.
 ### Inspector
-hoge
+DiaryMode object has DiaryPage1 and DiaryPage2.  
+Each object has a DiaryAnimation component.  
+You should make the settings for this component appropriate.
+![DiaryAnimation](images/diary-animation.jpg "DiaryAnimation")
+#### SmoothTime
+* *SmoothTime*
+ -> Animation speed.1 is about 1 second.
+#### ShouldMoveRight
+* *ShouldMoveRight*
+ -> Whether to move also to the right side.It is recommended not to change this setting.
 ### SampleImage
+![DiaryOpen](images/diary-open.jpg "DiaryOpen")
 --
 
 --
