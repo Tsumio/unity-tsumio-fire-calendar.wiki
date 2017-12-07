@@ -23,9 +23,9 @@ How To Use
 * *Default diary list can be registered from inspector of TsumioFireCalendar object*  
  -> This function is being executed by the CurrentCalendar script.  
 ### 特に重要なこと
-・1年1月から9999年12月までの表示が可能
-・Utilityクラスを使用する場合、Utilityクラスの使用以前に必ず一度はカレンダーを表示していなければならない
-・TsumioFireCalendarオブジェクトのインスペクターから日記の初期値を登録可能（CurrentCalendarスクリプト）
+* ・1年1月から9999年12月までの表示が可能
+* ・Utilityクラスを使用する場合、Utilityクラスの使用以前に必ず一度はカレンダーを表示していなければならない
+* ・TsumioFireCalendarオブジェクトのインスペクターから日記の初期値を登録可能（CurrentCalendarスクリプト）
 --
 
 --
