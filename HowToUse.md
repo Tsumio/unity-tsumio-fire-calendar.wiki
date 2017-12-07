@@ -130,10 +130,10 @@ Please refer to API Reference as well.
 ### Feature
 * *JsonData*  
  -> By using utility classes, you can output diary data in JSON format.Of course, it is also possible to read the output file again.  
- API Reference : ToJson, FromJson.
+ -> API Reference : ToJson, FromJson.
 * *ToSuitYou*  
  -> If you want to output in a format other than JSON format, or if you want to control the output folder finely, create a function for saving data yourself.  
- API Reference :  GetSaveFile, SetNewDiaryList.
+ -> API Reference :  GetSaveFile, SetNewDiaryList.
 * *NotEncrypted.*  
  -> ToJson function(refer API Reference) is not encrypted, so if you want to encrypt it, please implement it yourself.
 ### Usage
