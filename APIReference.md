@@ -1,5 +1,6 @@
 API Reference
 ====
+--
 ## DiaryDataUtility Class
 ### Properties
 * [DefaultDate](#defaultdate)
