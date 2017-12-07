@@ -31,9 +31,9 @@ Add a diary data to current diary list.
 If data is already exist in the date, overwrite text.
 ##### Parameters
 * *date*  
- The date to add the diary.
+ -> The date to add the diary.
 * *text*  
- The text to add in the date.
+ -> The text to add in the date.
 ##### Declaration
 ```csharp
 public static void AddDiaryData(DateTime date, string text);
@@ -47,13 +47,13 @@ If data is already exist in the date, overwrite text.
 Do the same thing as the DateTime version.
 ##### Parameters
 * *year*  
- The year of diary data to add.
+ -> The year of diary data to add.
 * *month*  
- The month of diary data to add.
+ -> The month of diary data to add.
 * *day*  
- The day of diary data to add.
+ -> The day of diary data to add.
 * *text*  
- The text to add in the date.
+ -> The text to add in the date.
 ##### Declaration
 ```csharp
 public static void AddDiaryData(int year, int month, int day, string text);
@@ -76,7 +76,7 @@ Set a new diary list.
 When you want to set loaded diary data, use this method.
 ##### Parameters
 * *newDiaryList*  
- A diary list to set.
+ -> A diary list to set.
 ##### Declaration
 ```csharp
 public static void SetNewDiaryList(List<DiaryData> newDiaryList);
@@ -88,7 +88,7 @@ public static void SetNewDiaryList(List<DiaryData> newDiaryList);
 When open the calendar, the date set here will be displayed first.
 ##### Parameters
 * *date*  
- The date you want to set for default day.
+ -> The date you want to set for default day.
 ##### Declaration
 ```csharp
 public static void SetDefaultDate(DateTime date);
@@ -101,11 +101,11 @@ When open the calendar, the date set here will be displayed first.
 Do the same thing as the DateTime version.
 ##### Parameters
 * *year*  
- The year you want to set for default day.
+ -> The year you want to set for default day.
 * *month*  
- The month you want to set for default day.
+ -> The month you want to set for default day.
 * *day*  
- The day you want to set for default day.
+ -> The day you want to set for default day.
 ##### Declaration
 ```csharp
 public static void SetDefaultDate(int year, int month, int day);
@@ -127,7 +127,7 @@ public static void ResetDefaultDate();
 Create diary list of json data to "persistentDataPath/calendar/fileName.json".
 ##### Parameters
 * *fileName*  
- Save name.
+ -> Save name.
 ##### Declaration
 ```csharp
 public static void ToJson(string fileName);
@@ -140,7 +140,7 @@ Load diary list of json data from "persistentDataPath/calendar/fileName.json".
 If the file does not exist, it throws an error log.
 ##### Parameters
 * *fileName*  
- Name to load
+ -> Name to load
 ##### Declaration
 ```csharp
 public static void FromJson(string fileName);
