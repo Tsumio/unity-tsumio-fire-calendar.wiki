@@ -7,7 +7,7 @@ API Reference
 * [AddDiaryData(DateTime date, string text)](#adddiarydata-datetime)
 * [AddDiaryData(int year, int month, int day, string text)](#adddiarydata)
 * [GetSaveFile()](#getsavefile)
-* [SetNewDiaryList(List<DiaryData> newDiaryList)](#setnewdiarylist)
+* [SetNewDiaryList(List&lt;DiaryData> newDiaryList)](#setnewdiarylist)
 * [SetDefaultDate(DateTime date)](#setdefaultdate-datetime)
 * [SetDefaultDate(int year, int month, int day)](#setdefaultdate)
 * [ResetDefaultDate()](#resetdefaultdate)
@@ -70,7 +70,7 @@ public static List<DiaryData> GetSaveFile();
 --
 
 --
-#### <a name="setnewdiarylist">SetNewDiaryList(List<DiaryData> newDiaryList)</a>
+#### <a name="setnewdiarylist">SetNewDiaryList(List&lt;DiaryData> newDiaryList)</a>
 Set a new diary list.  
 When you want to set loaded diary data, use this method.
 ##### Parameters
@@ -112,7 +112,7 @@ public static void SetDefaultDate(int year, int month, int day);
 --
 
 --
-#### <a name="resetdefaultdate">ResetDefaultDate</a>
+#### <a name="resetdefaultdate">ResetDefaultDate()</a>
 Reset the default date setting.  
 When you execute this method, and open calendar, the date set in the inspector or real time date is displayed first.
 ##### Declaration
