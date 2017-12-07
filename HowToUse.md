@@ -5,7 +5,7 @@ How To Use
 ### Outline
 * [Calendar](#calendar)
 * [Diary](#diary)
-* [Data Search](#data-search)
+* [Date Search](#date-search)
 * [Save Diary](#save-diary)
 ### Brief Summary
 * *It is possible to display from January 1st to December 9999*  
@@ -43,7 +43,7 @@ And can have a diary data of each day.
  -> A check mark will be displayed on today or the selected day or on the day with the diary.User can easily recognize.
 ### Usage
 To set up TsumioFireCalendar, you can use this calendar.  
-The calendar is the foundation of this program, and all programs of this asset work from the calendar as a starting point.
+The calendar is the foundation of this program, and all programs of this asset work from the calendar as a starting point.  
 If you want to use TsumioFireCalendar, you should set up this calendar.
 ### Inspector
 TsumioFireCalendar object has CurrentCalendar script component.  
@@ -90,37 +90,57 @@ Each object has a DiaryAnimation component.
 You should make the settings for this component appropriate.
 ![DiaryAnimation](images/diary-animation.jpg "DiaryAnimation")
 #### SmoothTime
-* *SmoothTime*
+* *SmoothTime*  
  -> Animation speed.1 is about 1 second.
 #### ShouldMoveRight
-* *ShouldMoveRight*
+* *ShouldMoveRight*  
  -> Whether to move also to the right side.It is recommended not to change this setting.
 ### SampleImage
 ![DiaryOpen](images/diary-open.jpg "DiaryOpen")
 --
 
 --
-## Data Search
+## Date Search
 ### About
-hoge
+Player can search date by seach box.  
+This search box merely looks for a date and jump, it does not search the content of the diary!
 ### Feature
-hoge
+* *ErrorDialog*  
+ -> When player input an incorrect date, an error dialog will be displayed.This dialog has no effect on the progress of the game.
+* *JapaneseInput*  
+ -> Player can input "1991/3" and others, supports inputs such as "平成3年".Perhaps it may correspond to the date input format of other languages.
 ### Usage
-hoge
+1. Click(or touch) search box.
+2. Input the date(for example 1991/3).
+3. Return.
+4. Jump to the inputted data.
 ### Inspector
-hoge
+N/A
 ### SampleImage
+![SearchBox](images/search-box.jpg "SearchBox")
 --
 
 --
 ## Save Diary
 ### About
-hoge
+Diary data added to this program can be saved to external data.  
+Several support functions are also available.  
+However, if you think that it does not fit your game implementation, please implement it so that it fits yourself.  
+Please refer to API Reference as well.
 ### Feature
-hoge
+* *JsonData*  
+ -> By using utility classes, you can output diary data in JSON format.Of course, it is also possible to read the output file again.  
+ API Reference : ToJson, FromJson.
+* *ToSuitYou*  
+ -> If you want to output in a format other than JSON format, or if you want to control the output folder finely, create a function for saving data yourself.  
+ API Reference :  GetSaveFile, SetNewDiaryList.
+* *NotEncrypted.*  
+ -> ToJson function(refer API Reference) is not encrypted, so if you want to encrypt it, please implement it yourself.
 ### Usage
-hoge
+Use DiaryDataUtility class.  
+And see the API Reference.
 ### Inspector
-hoge
+N/A
 ### SampleImage
+N/A
 --
